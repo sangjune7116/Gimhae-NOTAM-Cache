@@ -1,6 +1,6 @@
 {
- "fetchedAt": "2026-12-05T02:04:59.893724+09:00",
- "fetchedAtUTC": "2026-12-04T17:04:59.893743+00:00",
+ "fetchedAt": "2026-12-05T08:57:06.955839+09:00",
+ "fetchedAtUTC": "2026-12-04T23:57:06.955857+00:00",
  "source": "aim.koca.go.kr/xNotam (server-side, GitHub Actions)",
  "airport": "RKPK",
  "windowDays": 60,
