@@ -1,11 +1,25 @@
 {
- "fetchedAt": "2026-12-08T10:13:32.867996+09:00",
- "fetchedAtUTC": "2026-12-08T01:13:32.868012+00:00",
+ "fetchedAt": "2026-12-08T20:54:06.398495+09:00",
+ "fetchedAtUTC": "2026-12-08T11:54:06.398511+00:00",
  "source": "aim.koca.go.kr/xNotam (server-side, GitHub Actions)",
  "airport": "RKPK",
  "windowDays": 60,
- "count": 42,
+ "count": 43,
  "DATA": [
+  {
+   "LOCATION": "RKPK",
+   "QCODE_MEAN": "VOR/DME / Cancelled",
+   "SERIES": "A",
+   "NOTAM_NO": "A1820/26",
+   "ISSUE_TIME": "2612080320",
+   "ECODE": "VOR/DME KMH 113.800MHZ/CH85X NOTAM CNL",
+   "AIS_TYPE": "A",
+   "FULL_TEXT": "GG RKZZNAXX\r\n080320 RKRRYNYX\r\n(A1820/26 NOTAMC A1805/26 \r\nQ)RKRR/QNMCN/IV/BO/AE/000/999/3511N12856E025\r\nA)RKPK B)2612080320 \r\nE)VOR/DME KMH 113.800MHZ/CH85X NOTAM CNL)\r\n",
+   "QCODE": "QNMCN",
+   "SEQ": "16880183",
+   "FIR": "RKRR",
+   "EFFECTIVESTART": "2612080320"
+  },
   {
    "LOCATION": "RKPK",
    "QCODE_MEAN": "VOR/DME / Unserviceable",
