@@ -1,11 +1,25 @@
 {
- "fetchedAt": "2026-12-10T08:04:05.355975+09:00",
- "fetchedAtUTC": "2026-12-09T23:04:05.355996+00:00",
+ "fetchedAt": "2026-12-10T20:19:33.348341+09:00",
+ "fetchedAtUTC": "2026-12-10T11:19:33.348358+00:00",
  "source": "aim.koca.go.kr/xNotam (server-side, GitHub Actions)",
  "airport": "RKPK",
  "windowDays": 60,
- "count": 42,
+ "count": 43,
  "DATA": [
+  {
+   "LOCATION": "RKPK",
+   "QCODE_MEAN": "Taxiway(s) (specify) / Resumed normal operation",
+   "SERIES": "A",
+   "NOTAM_NO": "A1826/26",
+   "ISSUE_TIME": "2612100249",
+   "ECODE": "TWY D1 D2 RESUMED NML OPS",
+   "AIS_TYPE": "A",
+   "FULL_TEXT": "GG RKZZNAXX\r\n100249 RKRRYNYX\r\n(A1826/26 NOTAMC A1790/26 \r\nQ)RKRR/QMXAK/IV/BO/A/000/999/3511N12856E005\r\nA)RKPK B)2612100249 \r\nE)TWY D1 D2 RESUMED NML OPS)\r\n",
+   "QCODE": "QMXAK",
+   "SEQ": "16890299",
+   "FIR": "RKRR",
+   "EFFECTIVESTART": "2612100249"
+  },
   {
    "LOCATION": "RKPK",
    "QCODE_MEAN": "VOR/DME / Cancelled",
